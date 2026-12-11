@@ -1,0 +1,17 @@
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Thumbs.db
+.ignore/
+.ignore
+node_modules/
+package.json
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+tsconfig.json
+tsconfig.*.json
+*.tsbuildinfo
+dist/
+build/
